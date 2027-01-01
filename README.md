@@ -26,7 +26,16 @@ Please start with the [documentation](https://tamaspapp.eu/DynamicHMC.jl/dev/).
 
 - Some basic examples are available in [DynamicHMCExamples.jl](https://github.com/tpapp/DynamicHMCExamples.jl).
 
-- [DynamicHMCModels.jl](https://github.com/StatisticalRethinkingJulia/DynamicHMCModels.jl) contains worked examples from the [Statistical Rethinking](https://xcelab.net/rm/statistical-rethinking/) book.
+- Four book suites contain worked examples as [Pluto](https://plutojl.org) notebooks that follow each book chapter by chapter. Each suite has its own GitHub organization, with a notebook project that uses DynamicHMC.jl:
+
+  | Book | Organization | DynamicHMC notebooks |
+  |:--|:--|:--|
+  | *Statistical Rethinking* (McElreath) | [StatisticalRethinkingJulia](https://github.com/StatisticalRethinkingJulia) | [StatisticalRethinkingDHMCPluto.jl](https://github.com/StatisticalRethinkingJulia/StatisticalRethinkingDHMCPluto.jl) |
+  | *Regression and Other Stories* (Gelman, Hill & Vehtari) | [RegressionAndOtherStoriesJulia](https://github.com/RegressionAndOtherStoriesJulia) | [RegressionAndOtherStoriesDHMCPluto.jl](https://github.com/RegressionAndOtherStoriesJulia/RegressionAndOtherStoriesDHMCPluto.jl) |
+  | *Data Analysis Using Regression and Multilevel/Hierarchical Models* (Gelman & Hill) | [ARMModelingJulia](https://github.com/ARMModelingJulia) | [ARMDHMCPluto.jl](https://github.com/ARMModelingJulia/ARMDHMCPluto.jl) |
+  | *Bayesian Workflow* (Gelman, Vehtari, McElreath et al.) | [BayesianWorkflowCmdStanJulia](https://github.com/BayesianWorkflowCmdStanJulia) | [BayesianWorkflowDHMCPluto.jl](https://github.com/BayesianWorkflowCmdStanJulia/BayesianWorkflowDHMCPluto.jl) |
+
+  The DynamicHMC notebooks generally show the Stan version of a model, followed by its DynamicHMC version. The organizations also have versions of the notebooks that use [Turing.jl](https://github.com/TuringLang/Turing.jl) and [CmdStan.jl](https://github.com/StanJulia/CmdStan.jl).
 
 ## Support and participation
 
